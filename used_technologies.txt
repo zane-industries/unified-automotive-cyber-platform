@@ -1,0 +1,11 @@
+technologies and plateformes used in the project:
+
+
+ -Plateforme Raspberry avec pi OS
+ -STM32 discovery board
+ -TouchGFX
+ -CubeMx/CubeIDE
+ -FreeRTOS
+ -Bus CAN
+ -langages Python/C/C++
+ -interface GUI en utilisant library pyQt5
