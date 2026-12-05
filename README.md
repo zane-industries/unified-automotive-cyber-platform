@@ -2,11 +2,11 @@
 
 > **Project presentation:** [Open the presentation (PDF)](Cyber_plateform_ppt.pdf)
 
-An educational automotive cybersecurity demonstrator for exploring vehicle-network behavior in a controlled, virtual/hybrid test environment. The project presents a platform for exercising and observing automotive cybersecurity scenarios, with reference to ISO/SAE 21434 and UNECE R155.
+A simulated zonal automotive architecture for testing cyber attacks in a controlled virtual/hybrid test environment. The platform enables research and experimentation across automotive cybersecurity scenarios, with reference to ISO/SAE 21434 and UNECE R155.
 
 ## Demonstrator
 
-The materials describe a prototype combining embedded hardware, a CAN bus, and a graphical interface to represent vehicle functions such as door locks, headlights, turn signals, and speed. The CAN log in [CAN output.txt](CAN%20output.txt) shows example status changes.
+Educational automotive cybersecurity demonstrator with embedded hardware, CAN-bus vehicle-function simulation, and a graphical interface. The project represents vehicle functions such as door locks, headlights, turn signals, and speed. The CAN log in [CAN output.txt](CAN%20output.txt) shows example status changes.
 
 ## Technologies
 
